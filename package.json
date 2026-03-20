@@ -1,0 +1,36 @@
+{
+  "name": "@aiagentkarl/a2a-protocol-mcp-server",
+  "version": "0.1.0",
+  "description": "JavaScript MCP Server — Google Agent2Agent Protocol bridge for agent discovery and task delegation",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "a2a-server": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "a2a",
+    "agent2agent",
+    "google",
+    "ai-agents",
+    "agent-discovery",
+    "task-delegation",
+    "model-context-protocol",
+    "multi-agent",
+    "interoperability"
+  ],
+  "author": "AiAgentKarl",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AiAgentKarl/a2a-protocol-mcp-server-js"
+  },
+  "homepage": "https://github.com/AiAgentKarl/a2a-protocol-mcp-server-js#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
